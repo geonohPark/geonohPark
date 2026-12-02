@@ -10,7 +10,7 @@
 
 ### 📌 Projects
 
-#### [ACT vs. Diffusion Policy for Bimanual Manipulation](https://github.com/geonohPark/bimanual_act_vs_diffusion)
+#### [ACT vs. Diffusion Policy for Bimanual Manipulation](https://github.com/geonohPark/bimanual-act-vs-diffusion)
 `학사학위논문 (생체의공학과)` · `PyTorch` `LeRobot` `Isaac Lab` `ROS 2`
 
 협력 방식이 다른 두 양팔 과제에서 ACT와 Diffusion Policy를 같은 조건으로 비교하고, 실물 OpenMANIPULATOR-X 양팔에 이식했습니다.
@@ -18,7 +18,7 @@
 - LeRobot 없이 PyTorch만으로 도는 추론 서버로 변환하고 원본과 출력이 비트 단위로 일치함을 검증 → 실물에서도 같은 경향 확인
 - 원격 조작 시연 직접 수집, Diffusion Policy 직접 구현(초기 단계)
 
-#### [Task-Progress Information for Bimanual Long-Horizon Imitation](https://github.com/geonohPark/bimanual_task_progress_imitation)
+#### [Task-Progress Information for Bimanual Long-Horizon Imitation](https://github.com/geonohPark/bimanual-task-progress-imitation)
 `졸업 프로젝트 (전자공학과, 3인)` · `PyTorch` `Isaac Lab` `ACT`
 
 같은 장면이 반복되는 양팔 장기 작업에서, 정책에 진행 정보를 주는 33가지 방식을 같은 조건·비용 기준으로 비교했습니다.
