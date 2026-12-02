@@ -34,6 +34,9 @@
 - 근육 피로를 줄이려고 단/장 판별을 수축 시간 대신 수축 세기로 바꾸고, 히스테리시스로 오입력 방지
 - 펌웨어 전체 작성 (보정, 모스 디코딩, OLED·LCD 출력)
 
+#### Other Projects
+- [Chest X-ray Pneumonia Classification](https://github.com/geonohPark/chest-xray-pneumonia-classification) · 직접 설계한 CNN과 ResNet-50 전이학습 비교, Grad-CAM으로 판단 근거 시각화 · `PyTorch`
+
 ---
 
 ### 🛠 Tech Stack
