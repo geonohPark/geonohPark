@@ -30,11 +30,13 @@
 
 ### 🛠 Tech Stack
 
-**Robot Learning** · PyTorch, LeRobot, ACT, Diffusion Policy
-**Simulation** · Isaac Sim, Isaac Lab
-**Robotics** · ROS 2, OpenMANIPULATOR-X (Dynamixel), Inverse Kinematics
-**Signal · Embedded** · 생체신호 처리 (EMG, PPG), Arduino, MATLAB
-**Languages** · Python, C++, MATLAB
+| | |
+|---|---|
+| **Robot Learning** | PyTorch, LeRobot, ACT, Diffusion Policy |
+| **Simulation** | Isaac Sim, Isaac Lab |
+| **Robotics** | ROS 2, OpenMANIPULATOR-X (Dynamixel), Inverse Kinematics |
+| **Signal · Embedded** | 생체신호 처리 (EMG, PPG), Arduino, MATLAB |
+| **Languages** | Python, C++, MATLAB |
 
 ---
 
